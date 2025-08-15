@@ -1,0 +1,297 @@
+# Copyright (C) 2024 Faraz Ahmad
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Alt Meta Generator 1.0.0\n"
+"Report-Msgid-Bugs-To: https://stadiasoft.com\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: includes/class-alt-meta-generator.php:123
+msgid "Alt Meta Generator"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:124
+msgid "Alt Meta Generator"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:125
+msgid "Alt Meta Generator Settings"
+msgstr ""
+
+#: views/admin-page.php:15
+msgid "Alt Meta Generator"
+msgstr ""
+
+#: views/admin-page.php:25
+msgid "AI Service"
+msgstr ""
+
+#: views/admin-page.php:26
+msgid "OpenAI GPT-4o"
+msgstr ""
+
+#: views/admin-page.php:27
+msgid "Google Gemini Pro Vision"
+msgstr ""
+
+#: views/admin-page.php:28
+msgid "Anthropic Claude 3"
+msgstr ""
+
+#: views/admin-page.php:29
+msgid "Cohere Command"
+msgstr ""
+
+#: views/admin-page.php:35
+msgid "Custom Prompt (Optional)"
+msgstr ""
+
+#: views/admin-page.php:36
+msgid "Leave empty to use default prompt"
+msgstr ""
+
+#: views/admin-page.php:42
+msgid "Generate Options"
+msgstr ""
+
+#: views/admin-page.php:43
+msgid "Alt Tags"
+msgstr ""
+
+#: views/admin-page.php:44
+msgid "Names"
+msgstr ""
+
+#: views/admin-page.php:45
+msgid "Descriptions"
+msgstr ""
+
+#: views/admin-page.php:51
+msgid "Filters"
+msgstr ""
+
+#: views/admin-page.php:52
+msgid "Content Type"
+msgstr ""
+
+#: views/admin-page.php:53
+msgid "Attached to Content"
+msgstr ""
+
+#: views/admin-page.php:54
+msgid "Has Alt Text"
+msgstr ""
+
+#: views/admin-page.php:55
+msgid "Search by Name"
+msgstr ""
+
+#: views/admin-page.php:56
+msgid "Apply Filters"
+msgstr ""
+
+#: views/admin-page.php:57
+msgid "Clear Filters"
+msgstr ""
+
+#: views/admin-page.php:63
+msgid "Generate for Selected"
+msgstr ""
+
+#: views/admin-page.php:64
+msgid "Select All"
+msgstr ""
+
+#: views/admin-page.php:65
+msgid "Deselect All"
+msgstr ""
+
+#: views/settings-page.php:15
+msgid "Alt Meta Generator Settings"
+msgstr ""
+
+#: views/settings-page.php:25
+msgid "API Configuration"
+msgstr ""
+
+#: views/settings-page.php:31
+msgid "OpenAI API Key"
+msgstr ""
+
+#: views/settings-page.php:36
+msgid "Get your API key from"
+msgstr ""
+
+#: views/settings-page.php:44
+msgid "Google Gemini API Key"
+msgstr ""
+
+#: views/settings-page.php:49
+msgid "Get your API key from"
+msgstr ""
+
+#: views/settings-page.php:57
+msgid "Anthropic Claude API Key"
+msgstr ""
+
+#: views/settings-page.php:62
+msgid "Get your API key from"
+msgstr ""
+
+#: views/settings-page.php:70
+msgid "Cohere API Key"
+msgstr ""
+
+#: views/settings-page.php:75
+msgid "Get your API key from"
+msgstr ""
+
+#: views/settings-page.php:83
+msgid "Default AI Service"
+msgstr ""
+
+#: views/settings-page.php:84
+msgid "OpenAI GPT-4o"
+msgstr ""
+
+#: views/settings-page.php:85
+msgid "Google Gemini Pro Vision"
+msgstr ""
+
+#: views/settings-page.php:86
+msgid "Anthropic Claude 3"
+msgstr ""
+
+#: views/settings-page.php:87
+msgid "Cohere Command"
+msgstr ""
+
+#: views/settings-page.php:95
+msgid "Default Prompt"
+msgstr ""
+
+#: views/settings-page.php:97
+msgid "This prompt will be used when no custom prompt is provided."
+msgstr ""
+
+#: views/settings-page.php:103
+msgid "Default Generation Options"
+msgstr ""
+
+#: views/settings-page.php:107
+msgid "Generate Alt Tags"
+msgstr ""
+
+#: views/settings-page.php:110
+msgid "Generate Names"
+msgstr ""
+
+#: views/settings-page.php:113
+msgid "Generate Descriptions"
+msgstr ""
+
+#: views/settings-page.php:119
+msgid "Auto Generation"
+msgstr ""
+
+#: views/settings-page.php:122
+msgid "Automatically generate alt tags when images are uploaded"
+msgstr ""
+
+#: views/settings-page.php:130
+msgid "Save Settings"
+msgstr ""
+
+#: views/settings-page.php:131
+msgid "Test API Keys"
+msgstr ""
+
+#: views/settings-page.php:137
+msgid "Usage Statistics"
+msgstr ""
+
+#: views/settings-page.php:142
+msgid "Total Images Processed"
+msgstr ""
+
+#: views/settings-page.php:147
+msgid "Total Generations"
+msgstr ""
+
+#: views/settings-page.php:152
+msgid "Service Usage"
+msgstr ""
+
+#: views/settings-page.php:161
+msgid "No usage data available"
+msgstr ""
+
+#: views/settings-page.php:167
+msgid "Recent Activity"
+msgstr ""
+
+#: views/settings-page.php:172
+msgid "Image"
+msgstr ""
+
+#: views/settings-page.php:173
+msgid "Service"
+msgstr ""
+
+#: views/settings-page.php:174
+msgid "Generated"
+msgstr ""
+
+#: views/settings-page.php:175
+msgid "Date"
+msgstr ""
+
+#: views/settings-page.php:185
+msgid "Unknown Image"
+msgstr ""
+
+#: views/settings-page.php:190
+msgid "Alt Tag"
+msgstr ""
+
+#: views/settings-page.php:191
+msgid "Name"
+msgstr ""
+
+#: views/settings-page.php:192
+msgid "Description"
+msgstr ""
+
+#: views/settings-page.php:200
+msgid "No recent activity"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:108
+msgid "Unauthorized"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:115
+msgid "Invalid image ID"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:135
+msgid "Image meta updated successfully"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:137
+msgid "Failed to update image meta"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:295
+msgid "Settings saved successfully"
+msgstr ""
+
+#: includes/class-alt-meta-generator.php:310
+msgid "Settings"
+msgstr ""

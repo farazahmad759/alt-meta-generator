@@ -1,0 +1,39 @@
+# WordPress.org Plugin Repository
+# Exclude development files from distribution
+
+# Development files
+*.log
+*.sql
+*.sqlite
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+
+# Build files
+*.zip
+*.tar.gz
+
+# Documentation
+README.md
+CONTRIBUTING.md
+CHANGELOG.md
+
+# Test files
+tests/
+phpunit.xml
+.phpunit.result.cache
